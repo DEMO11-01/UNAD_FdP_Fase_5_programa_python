@@ -45,3 +45,12 @@ def datos_entrada():
         cliente[2] = eventos
         matriz.append(cliente)
         return matriz
+    
+matriz = datos_entrada()
+def clasificacion_cliente(tiempo, eventos):
+    if tiempo > 180 and eventos > 8:
+        return "Alto"
+    elif tiempo < 60 or eventos < 3:
+        return "Bajo"
+    else:
+        return "Medio"
