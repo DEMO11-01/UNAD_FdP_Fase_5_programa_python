@@ -44,7 +44,7 @@ def datos_entrada():
         cliente[1] = tiempo
         cliente[2] = eventos
         matriz.append(cliente)
-        return matriz
+    return matriz
     
 matriz = datos_entrada()
 def clasificacion_cliente(tiempo, eventos):
@@ -54,3 +54,10 @@ def clasificacion_cliente(tiempo, eventos):
         return "Bajo"
     else:
         return "Medio"
+    
+for row in matriz:
+    id_cliente = row[0]
+    tiempo = row[1]
+    eventos = row[2]
+    final = clasificacion_cliente(tiempo, eventos)
+    print(f"ID del cliente: {id_cliente}. Clasificación final: {final}")
