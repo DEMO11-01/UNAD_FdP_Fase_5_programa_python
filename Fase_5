@@ -8,3 +8,40 @@ def datos_entrada():
             break
         except ValueError:
             print("Debe ingresar un carácter numérico.")
+            
+    matriz = [] 
+    for i in range(preguntar):
+        cliente = [0,0,0]
+        print(f"Cliente {i+1}:")
+        while True:
+            try:
+                id_cliente = int(input("Ingrese el ID del cliente: "))
+                if id_cliente <= 0:
+                    print("Ingrese un número positivo.")
+                    continue
+                break
+            except ValueError:
+                print("Debe ingresar un carácter numérico.")
+        while True:
+            try:                
+                tiempo = int(input("Ingrese la duración en segundos: "))
+                if tiempo <= 0:
+                    print("Ingrese un número positivo.")
+                    continue
+                break
+            except ValueError:
+                print("Debe ingresar un carácter numérico.")        
+        while True:
+            try:
+                eventos = int(input("Ingrese el número de eventos: "))
+                if eventos <= 0:
+                    print("Ingrese un número positivo.")
+                    continue
+                break
+            except ValueError:
+                print("Debe ingresar un carácter numérico.")
+        cliente[0] = id_cliente
+        cliente[1] = tiempo
+        cliente[2] = eventos
+        matriz.append(cliente)
+        return matriz
