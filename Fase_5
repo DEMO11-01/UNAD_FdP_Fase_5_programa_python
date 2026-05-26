@@ -1,0 +1,10 @@
+def datos_entrada():
+    while True:
+        try:
+            preguntar = int(input("Ingrese el número de clientes: "))
+            if preguntar <= 0:
+                print("Ingrese un número positivo.")
+                continue
+            break
+        except ValueError:
+            print("Debe ingresar un carácter numérico.")
